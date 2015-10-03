@@ -6,6 +6,8 @@ sudo apt-get update
 sudo apt-get install numix-folders
 ```
 
+For Arch users there's a [community maintained package](https://aur.archlinux.org/packages/numix-folders-git/) in the AUR which builds from this GitHub.
+
 Users of other distros can use the following method:
 ```bash
 cd /opt
